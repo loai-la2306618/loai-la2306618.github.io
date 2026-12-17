@@ -1,0 +1,29 @@
+# Loai Abouelezz
+
+> I’m a Computer Science student, focused on artificial intelligence, machine learning, and data science. Based in Doha, Qatar.
+
+BSc in Computer Science, Qatar University · Expected December 2027.
+
+I turn ideas into working projects, taking ownership of the process and pushing through the difficult parts to get the details right.
+
+Site: https://loaiabouelezz.dev/
+CV: https://loaiabouelezz.dev/Loai_Abouelezz_CV.pdf
+
+## Work
+
+All projects are shown at https://loaiabouelezz.dev/#work
+
+- Nasq (Original prototype): An operational workspace bringing attendance, schedules, handoffs, and an AI work assistant into one mobile experience.
+- Wathba (Hackathon prototype): Therapist demonstrations meet browser-based pose tracking, movement comparison, and feedback in Arabic and English.
+- Shefra (In development): An Arabic-first self-awareness project exploring adaptive conversations, behavioral patterns, and small practical steps.
+- [Fahoom](https://fahoom.vercel.app/) (Deployed MVP): Configurable voice and text assistants that collect information, validate it, and turn a conversation into a confirmed request.
+- UniHub (Interactive frontend): A shared home for student communities, events, opportunities, and connections across universities in Qatar.
+- Ruwad (Interactive frontend): A founder community for discovering businesses, opportunities, people, and conversations.
+- MVPivot (Paused exploration): A landing-page exploration for an AI startup-building platform. The page was built; the broader platform remained a concept.
+- Data, from raw to ready (Academic projects · 2026): A Databricks lakehouse, a Gold-layer star schema, predictive analytics, and a randomized A/B experiment.
+
+## Contact
+
+- Email: loaiabouelezz@gmail.com
+- GitHub: https://github.com/loai-la2306618
+- LinkedIn: https://www.linkedin.com/in/loai-abouelezz-a2bb09389/
